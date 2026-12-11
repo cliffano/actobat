@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+- Add apt update prior to installing extra apts
+
 ## 1.6.0 - 2026-11-23
 ### Added
 - Add CodeQL code scanning workflow and Code Scanning Status badge
